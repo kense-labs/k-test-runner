@@ -1,0 +1,8 @@
+{
+  "scope": "显式登记 K 测试函数，顺序执行并区分预期失败、意外成功和内部错误。不扫描源码或隔离崩溃。",
+  "domain": "两个用例的结果码与预期失败掩码组合。",
+  "mutant": [
+    "    if status == 1 && expected { r.expected_failures += 1; return; }",
+    "    if status == 0 && expected { r.expected_failures += 1; return; }"
+  ]
+}
